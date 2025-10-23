@@ -1,0 +1,93 @@
+
+    body{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        background-color: rgb(151, 183, 219);
+        margin: 0px;
+        padding: 20px;
+        text-align: center;
+    }
+    .contenedor1{
+        background-color: rgb(2, 52, 109);
+        width: 100%;
+        margin: auto ;
+        padding: 10px;
+        border-radius: 6px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 001);
+        
+    }
+
+.contenedor2{
+        background-color: rgb(89, 152, 224);
+        width: 100%;
+        margin: auto ;
+        padding: 10px;
+        border-radius: 6px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 001);
+        
+    }
+    .contenedor3{
+        background-color: rgb(247, 225, 207);
+        width: 70%;
+        margin: auto ;
+        padding: 10px;
+        border-radius: 6px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 001);
+        
+    }
+   
+   
+    h1{
+        text-align: center;
+        color: rgb(255, 255, 255);
+        box-shadow: 0 0 10px rgba(red, green, blue, alpha);
+        font size: 1 ;
+    }
+    nav{
+        
+        padding: 12 px;
+        text-align: center;
+    }
+    nav a{
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: rgb(251, 255, 0);
+        text-decoration: underline;
+    }
+    table{
+        width: 100%;
+        border-collapse: collapse;
+        margin:  20px 0;
+        background-color: #ffe;
+    }
+    label{
+        display: block;
+        margin: 10px 0px 5px;
+        font-weight: bold;
+    }
+    input, textarea, select{
+        width: 71.5%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 2px solid #030303;
+        border-radius: 4px;
+    }
+    input[type= "submit"]{
+        background-color: rgb(10, 97, 179);
+        color: antiquewhite;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    
+    footer{
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-top: 40px;
+    }
+    
